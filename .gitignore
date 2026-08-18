@@ -45,3 +45,4 @@ env/
 *.pdf
 *.md
 !README.md
+!assets/*.png
